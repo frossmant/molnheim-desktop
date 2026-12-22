@@ -1,0 +1,15 @@
+name: Molnheim
+settings:
+  PRODUCT_NAME: Molnheim
+  INFOPLIST_KEY_CFBundleDisplayName: Molnheim
+  SWIFT_VERSION: "5.0"
+targets:
+  MolnheimMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [macos, Core, Shared]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.kvmdeck.mac
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_NSLocalNetworkUsageDescription: Connect to your WebVirtCloud server on the local network.
